@@ -2,4 +2,4 @@
 
 solve this
 
-- [ bee ] (https://beta.programming.in.th/tasks/1007)
+- [bee](https://beta.programming.in.th/tasks/1007)
